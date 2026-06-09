@@ -1,0 +1,6 @@
+{
+  "name": "My Dream Interiors",
+  "description": "Premium luxury interior design services in Hyderabad - Modular Kitchen, Wardrobes, False Ceiling, and Complete Home Solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

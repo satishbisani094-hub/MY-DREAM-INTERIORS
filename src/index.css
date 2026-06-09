@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+
+  --color-gold: #D4AF37;
+  --color-gold-hover: #C5A02E;
+  --color-gold-soft: #FDFBF4;
+  --color-charcoal: #1F2937;
+  --color-dark: #0D0E12;
+  --color-dark-card: #15181E;
+  --color-gold-dark: #A1801C;
+  --color-whatsapp: #25D366;
+  --color-whatsapp-hover: #20BA56;
+}
+
+/* Fluid clean scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Premium Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0D0E12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 9999px;
+  border: 2px solid #0D0E12;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A02E;
+}
+
+/* Highlight style */
+::selection {
+  background-color: #D4AF37;
+  color: #0D0E12;
+}
